@@ -12,8 +12,8 @@ class GoPremiem extends StatefulWidget {
 
 class _GoPremiemState extends State<GoPremiem> {
   bool _loading = false;
-  //sk_test_51SKH8gIgGg35yfja7BshXfR9TSCXH3oXCpDTAGCKKVNEw4yC4ZsvOZJBsxXV4a6afcSFA0fe1hRN36yNNaIZfCtt00QNqKHSRz
   
+
   final int _amount = 500;
 
   Future<Map<String, dynamic>> _createPaymentIntent(
