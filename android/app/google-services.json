@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "240185167785",
+    "project_id": "autha-f6975",
+    "storage_bucket": "autha-f6975.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:240185167785:android:bcbbcb3841b016f5ee7eb8",
+        "android_client_info": {
+          "package_name": "com.example.task_management_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzFIG6RTD6kCWaRjNE0oOPDs1DWkq0Ujg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
