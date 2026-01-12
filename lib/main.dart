@@ -9,8 +9,10 @@ import 'package:task_management_app/util/auth_page.dart';
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
-  Stripe.publishableKey = 'pk_test_51SKH8gIgGg35yfjagv928Ji7VAvfScwQigIx27XN6nTXLai8J1ru5zr2hfW6c6Ndych7r0afMIfZPTz9DsdFqf0y00vT7H600Q';
-  Stripe.merchantIdentifier = 'merchant.com.example';
+  //pk_test_51SKH8gIgGg35yfjagv928Ji7VAvfScwQigIx27XN6nTXLai8J1ru5zr2hfW6c6Ndych7r0afMIfZPTz9DsdFqf0y00vT7H600Q
+  //merchant.com.example
+  Stripe.publishableKey = 'YOUR_PUBLISHABLE_KEY';
+  Stripe.merchantIdentifier = 'YOUR_MERCHANT_IDENTIFIER';
   runApp(const MyApp());
 }
 

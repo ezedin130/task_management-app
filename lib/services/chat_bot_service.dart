@@ -2,8 +2,10 @@ import 'dart:convert';
 import 'package:http/http.dart' as http;
 
 class GeminiService {
-  static const String _apiKey = 'AIzaSyB4LJN7aZAbxhi_e3xQHaxnPKM8BmAkrCg';
-  static const String _model = 'gemini-2.5-flash';
+  //AIzaSyB4LJN7aZAbxhi_e3xQHaxnPKM8BmAkrCg
+  //gemini-2.5-flash
+  static const String _apiKey = 'YOUR_API_KEY';
+  static const String _model = 'YOUR_MODEL';
 
   static Future<String> sendMessage(String userMessage) async {
     final url = Uri.parse(
